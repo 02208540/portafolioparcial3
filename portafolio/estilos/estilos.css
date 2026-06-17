@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #f37bc2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor{
+    background: white;
+    width: 700px;
+    padding: 40px;
+    text-align: center;
+}
+
+.foto img{
+    width: 180px;
+    height: 180px;
+    background: black;
+    border-radius: 50%;
+    margin: auto 20px;
+}
+
+h1{
+    font-size: 50px;
+}
+
+h2{
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+
+}
+
+.icono{
+    width: 50px;
+    height: 50px;
+    color: skyblue;
+    font-size: 300%;
+    cursor: pointer;
+}
+
+h3{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.practicas{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.practicas a{
+    background: black;
+    color: cyan;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.practicas a:hover{
+    background: #333;
+}
